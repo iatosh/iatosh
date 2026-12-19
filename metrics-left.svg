@@ -51,7 +51,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M1 2.5A2.5 2.5 0 013.5 0h8.75a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V1.5h-8a1 1 0 00-1 1v6.708A2.492 2.492 0 013.5 9h3.25a.75.75 0 010 1.5H3.5a1 1 0 100 2h5.75a.75.75 0 010 1.5H3.5A2.5 2.5 0 011 11.5v-9zm13.23 7.79a.75.75 0 001.06-1.06l-2.505-2.505a.75.75 0 00-1.06 0L9.22 9.229a.75.75 0 001.06 1.061l1.225-1.224v6.184a.75.75 0 001.5 0V9.066l1.224 1.224z"/>
                             </svg>
-                            Contributed to 36 repositories
+                            Contributed to 37 repositories
                         </div>
                     </section>
                 </div>
@@ -71,10 +71,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="213.00013598376634" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="213.00013598376634" y="0" width="110.84214394819487" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="323.84227993196123" y="0" width="69.31548585475761" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="393.1577657867188" y="0" width="66.84223421328116" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="229.36236961053697" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="229.36236961053697" y="0" width="103.44521386087378" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="332.80758347141074" y="0" width="64.810826216125" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="397.61840968753575" y="0" width="62.381590312464276" height="8" fill="#555555"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -86,7 +86,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>46.3%</div>
+                                <div>49.86%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -97,7 +97,7 @@
                                 Shell
                             </div>
                             <small>
-                                <div>15.07%</div>
+                                <div>14.09%</div>
                             </small>
                         </div>
                     </section>
@@ -110,7 +110,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>24.1%</div>
+                                <div>22.49%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -121,7 +121,7 @@
                                 C
                             </div>
                             <small>
-                                <div>14.53%</div>
+                                <div>13.56%</div>
                             </small>
                         </div>
                     </section>
